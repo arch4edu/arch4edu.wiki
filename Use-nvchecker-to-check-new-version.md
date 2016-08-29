@@ -1,4 +1,3 @@
-
 ### What's nvchecker
 
 [nvchecker](https://github.com/lilydjwg/nvchecker) developed by [lilydjwg](https://github.com/lilydjwg), is an easy-to-use tool to check if a new version of software has been released. Now [lilac](lilac) is using nvchecker to check new versions for all packages.
@@ -23,7 +22,9 @@ aur=
 [pkgname]
 github=username/repository
 ```
-For more usage, please see [examples in arch4edu](https://github.com/arch4edu/arch4edu/blob/master/nvchecker.ini),
-[examples in archlinuxcn](https://github.com/archlinuxcn/repo/blob/master/nvchecker.ini),
-[wikipage at archlinuxcn](https://github.com/archlinuxcn/repo/wiki/use-nvchecker-to-check-new-version)
-and [nvchecker's documentation](https://github.com/lilydjwg/nvchecker/blob/master/README.rst).
+
+### See also
+* [examples in arch4edu](https://github.com/arch4edu/arch4edu/blob/master/nvchecker.ini)
+* [examples in archlinuxcn](https://github.com/archlinuxcn/repo/blob/master/nvchecker.ini)
+* [wikipage at archlinuxcn](https://github.com/archlinuxcn/repo/wiki/use-nvchecker-to-check-new-version)
+* [nvchecker's documentation](https://github.com/lilydjwg/nvchecker/blob/master/README.rst)
