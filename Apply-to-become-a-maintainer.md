@@ -1,4 +1,4 @@
-If you would like to join us as a packager, you should have:
+If you would like to join us as a maintainer, you should have:
 
 * An email with suffix **.edu**, because this is arch4**edu** ;)
 * Enough time to update and maintain your own packages
