@@ -4,8 +4,8 @@
 * [Submit a package request](ubmit-a-package-request)
 
 ### Maintainer's Manual
+* [Add a package into arch4edu](Add-a-package-to-arch4edu)
 * [Use nvchecker to check new version](Use-nvchecker-to-check-new-version)
-* [Add a package into arch4edu](google.com)
 * [Let lilac update a package automatically]()
 
 ### Cooperation
