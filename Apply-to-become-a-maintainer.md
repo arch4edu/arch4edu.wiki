@@ -1,6 +1,7 @@
 If you would like to join us as a maintainer, you should have:
 
 * An email with suffix **.edu**, because this is arch4**edu** ;)
+* At least 5 packages you want to maintain
 * Enough time to update and maintain your own packages
 * Experience with shell scripts, makepkg, PKGBUILD, basic git usage, compiler options, and the ability to look into the package dependencies and error messages.
 * Endurance and responsibility. Orphan packages will be dropped within one week from our repo.
