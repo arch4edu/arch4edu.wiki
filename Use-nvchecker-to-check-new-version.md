@@ -24,5 +24,6 @@ aur=
 github=username/repository
 ```
 For more usage, please see [examples in arch4edu](https://github.com/arch4edu/arch4edu/blob/master/nvchecker.ini),
-[examples in archlinuxcn](https://github.com/archlinuxcn/repo/blob/master/nvchecker.ini)
+[examples in archlinuxcn](https://github.com/archlinuxcn/repo/blob/master/nvchecker.ini),
+[wikipage at archlinuxcn](https://github.com/archlinuxcn/repo/wiki/use-nvchecker-to-check-new-version)
 and [nvchecker's documentation](https://github.com/lilydjwg/nvchecker/blob/master/README.rst).
