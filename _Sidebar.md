@@ -10,4 +10,4 @@
 
 ### Cooperation
 * [Apply to become a maintainer](Apply-to-become-a-maintainer)
-* [Apply for setup a mirror site](Apply-for-setup-a-mirror-site)
+* [Apply for creating a mirror site](Apply-for-creating-a-mirror-site)
