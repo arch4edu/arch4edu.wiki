@@ -1,9 +1,7 @@
-1. Please select a mirror
+1. Please select a mirror site
 
-* China
-	* Tsinghua University
-
-http://mirrors.tuna.tsinghua.edu.cn/arch4edu
+	* China
+		* http://mirrors.tuna.tsinghua.edu.cn/arch4edu
 
 2. Add
 ```
