@@ -8,6 +8,6 @@
 * [Use nvchecker to check new version](Use-nvchecker-to-check-new-version)
 * [Let lilac update a package automatically]()
 
-### Cooperation
+### Make arch4edu stronger
 * [Apply to become a maintainer](Apply-to-become-a-maintainer)
 * [Apply for creating a mirror site](Apply-for-creating-a-mirror-site)
