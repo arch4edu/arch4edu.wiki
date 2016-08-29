@@ -8,12 +8,14 @@
 The configuration file, [nvchecker.ini](https://github.com/arch4edu/arch4edu/blob/master/nvchecker.ini), listing version sources for repo packages.
 
 If you want to add a new package, please specific its version source under your session in `nvchecker.ini`.
+
 * Track from AUR
 ```
 # Your Name <your@email> {{{1
 [pkgname]
 aur=
 ```
+
 > `{{{1` is for vim, so that vim will fold configurations by name
 
 * Track from github
