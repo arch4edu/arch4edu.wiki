@@ -3,9 +3,9 @@ Now arch4edu let [lilac](https://github.com/arch4edu/lilac) to build package aut
 So if you want to add a package to arch4edu, please:
 
 1. Clone the repository from github
-
-	git clone git@github.com:arch4edu/arch4edu
-
+```
+git clone git@github.com:arch4edu/arch4edu
+```
 2. [Setup the version source of this package in `nvchecker.ini`](Use-nvchecker-to-check-new-version)
 3. Create lilac.py for this package
 4. Commit these changes with message `addpkg: pkgname`
