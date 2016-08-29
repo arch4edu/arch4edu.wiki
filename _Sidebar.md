@@ -7,6 +7,7 @@
 * [Add a package into arch4edu](Add-a-package-to-arch4edu)
 * [Use nvchecker to check new version](Use-nvchecker-to-check-new-version)
 * [Let lilac update a package automatically](Let-lilac-update-a-package-automatically)
+* [Tricks & tips](Tricks-and-tips)
 
 ### Make arch4edu stronger
 * [Apply to become a maintainer](Apply-to-become-a-maintainer)
