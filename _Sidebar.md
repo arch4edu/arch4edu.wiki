@@ -1,5 +1,13 @@
 ### User's Manual
-* [link](google.com)
+* [Add arch4edu to your Archlinux](Add-arch4edu-to-your-Archlinux)
+* [Mark a package OUT_OF_DATE](Mark-a-package-OUT_OF_DATE)
+* [Submit a package request](ubmit-a-package-request)
 
 ### Maintainer's Manual
-* [link](google.com)
+* [Use nvchecker to check new version](Use-nvchecker-to-check-new-version)
+* [Add a package into arch4edu](google.com)
+* [Let lilac update a package automatically]()
+
+### Cooperation
+* [Apply to become a maintainer](Apply-to-become-a-maintainer)
+* [Apply for setup a mirror site](Apply-for-setup-a-mirror-site)
