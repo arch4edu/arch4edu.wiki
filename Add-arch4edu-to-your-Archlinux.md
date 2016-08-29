@@ -1,4 +1,4 @@
-1. Please select a mirror site
+1. Please select a mirror site.
 
 	* China
 		* http://mirrors.tuna.tsinghua.edu.cn/arch4edu
