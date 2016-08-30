@@ -63,6 +63,7 @@ if __name__ == '__main__'
   single_main()
 ```
 4. Run your lilac.py
+
 **ATTENTION: DO NOT USE `./lilacrun` OR `./lilac` UNLESS YOU FULLY UNDERSTAND HOW LILAC WORKS**
 
 ```
@@ -83,4 +84,4 @@ See also
 ========
 * [existing `lilac.py` in arch4edu](https://github.com/arch4edu/arch4edu)
 * [existing `lilac.py` in archlinuxcn](https://github.com/archlinuxcn/repo)
-* [Another templates for `lilac.py`](https://github.com/archlinuxcn/lilac/tree/master/templates)
+* [Other templates for `lilac.py`](https://github.com/archlinuxcn/lilac/tree/master/templates)
