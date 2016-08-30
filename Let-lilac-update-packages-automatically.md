@@ -29,8 +29,7 @@ Here are the explainations.
 	* `extra-x86_64`: if this package is not a multilib package and all of its dependencies are in the official repositories.
 	* `multilib`: if this package is a multilib package and all of its dependencies are in the official repositories.
 	* `arch4edu-x86_64`: if this package is not a multilib package and some of its dependencies are in arch4edu.
-	* `multilib-arch4edu`: if this package is a multilib package and some of its dependencies are in arch4edu.
-
+	* `multilib-arch4edu`: if this package is a multilib package and some of its dependencies are in arch4edu.  
 **NOTE**:We don't maintain any package for i686 architecture.
 
 * `depends` is a list. It should be the dependencies of this package in arch4edu. lilac will try to update the dependencies before update the package.
@@ -63,22 +62,17 @@ if __name__ == '__main__'
   single_main()
 ```
 4. Run your lilac.py
-
-**ATTENTION: DO NOT USE `./lilacrun` OR `./lilac` UNLESS YOU FULLY UNDERSTAND HOW LILAC WORKS**
-
 ```
 ./lilac.py
 ```
+**ATTENTION: DO NOT USE `./lilacrun` OR `./lilac` UNLESS YOU FULLY UNDERSTAND HOW LILAC WORKS**  
 
 ### How to deploy a lilac bot
-
-**ATTENTION: DO NOT USE `./lilacrun` OR `./lilac` UNLESS YOU FULLY UNDERSTAND HOW LILAC WORKS**
-
 If you want to run the whole lilac program yourself, please:
 
-* **COMMENT OUT THE LINES RELEVANT `git_push()`**
-* **COMMENT OUT THE LINES RELEVANT `sendmail()`**
-* **LOCALIZE THE VARABLES AT THE TOP OF `lilac`**
+1. **COMMENT OUT THE LINES RELEVANT `git_push()`**
+2. **COMMENT OUT THE LINES RELEVANT `sendmail()`**
+3. **LOCALIZE THE VARABLES AT THE TOP OF `lilac`**
 
 See also
 ========
