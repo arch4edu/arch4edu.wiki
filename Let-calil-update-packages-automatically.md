@@ -1,8 +1,8 @@
-### Who is lilac
-lilac developed by [lilydjwg](https://github.com/lilydjwg) is the build bot for arch4edu.
-It is forked from [the lilac for archlinuxcn](https://github.com/archlinuxcn/lilac).
+### Who is Calil
+calil is the build bot for arch4edu.
+It is a variant of [lilac, the build bot for archlinuxcn](https://github.com/archlinuxcn/lilac) developed by [lilydjwg](https://github.com/lilydjwg).
 
-lilac is acticated at 0:00 everyday. It uses nvchecker to find the packages which have new versions and updates them if they have `lilac.py`.
+calil will run at 0:00 everyday. It uses nvchecker to find the packages which have new versions and updates them if they have `lilac.py`.
 
 ### How to write a lilac.py for a package
 
