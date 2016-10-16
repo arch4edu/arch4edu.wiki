@@ -1,6 +1,6 @@
 ### What's nvchecker
 
-[nvchecker](https://github.com/lilydjwg/nvchecker) developed by [lilydjwg](https://github.com/lilydjwg), is an easy-to-use tool to check if a new version of software has been released. Now [lilac](lilac) is using nvchecker to check new versions for all packages.
+[nvchecker](https://github.com/lilydjwg/nvchecker) developed by [lilydjwg](https://github.com/lilydjwg), is an easy-to-use tool to check if a new version of software has been released. Now [calil](https://github.com/calilbot) is using nvchecker to check new versions for all packages.
 
 ### Basic usage to setup the version source of a package
 

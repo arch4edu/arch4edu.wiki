@@ -1,6 +1,6 @@
 ### Who is calil
 calil is the build bot for arch4edu.
-It is a variant of [lilac, the build bot for archlinuxcn](https://github.com/archlinuxcn/lilac) developed by [lilydjwg](https://github.com/lilydjwg).
+It is a variant of [lilac](https://github.com/archlinuxcn/lilac), the build bot for archlinuxcn developed by [lilydjwg](https://github.com/lilydjwg).
 
 calil will run at 0:00 everyday. It uses nvchecker to find the packages which have new versions and updates them if they have `lilac.py`.
 

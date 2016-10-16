@@ -19,7 +19,7 @@ In details, we are maintaining the software includind but not limited to the fol
 ### Maintainer's Manual
 * [Add a package into arch4edu](Add-a-package-to-arch4edu)
 * [Use nvchecker to check new version](Use-nvchecker-to-check-new-version)
-* [Let lilac update packages automatically](Let-lilac-update-packages-automatically)
+* [Let calil update packages automatically](Let-calil-update-packages-automatically)
 * [Tricks & tips](Tricks-and-tips)
 
 ### Make arch4edu stronger
