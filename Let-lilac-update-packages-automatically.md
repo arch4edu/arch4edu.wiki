@@ -65,14 +65,14 @@ if __name__ == '__main__'
 ```
 ./lilac.py
 ```
-**ATTENTION: DO NOT USE `./lilacrun` OR `./lilac` UNLESS YOU FULLY UNDERSTAND HOW LILAC WORKS**  
+**ATTENTION: DO NOT RUN `./lilac` UNLESS YOU FULLY UNDERSTAND HOW LILAC WORKS**  
 
 ### How to deploy a lilac bot
 If you want to run the whole lilac program yourself, please:
 
-1. **COMMENT OUT THE LINES RELEVANT `git_push()`**
-2. **COMMENT OUT THE LINES RELEVANT `sendmail()`**
-3. **LOCALIZE THE VARABLES AT THE TOP OF `lilac`**
+1. **GENERATE YOUR OWN CONFIGURATION BY `cp config.ini.sample config.ini` AND LOCALIZE IT**
+2. **SET `git_push = no` IN YOUR `config.ini`**
+3. **SET `send_email = no` IN YOUR `config.ini`**
 
 See also
 ========
