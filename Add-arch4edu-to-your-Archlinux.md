@@ -1,9 +1,9 @@
-1. Please select a mirror site.
+1. Please select a mirror site of arch4edu.
 	* China
 		* Tsinghua University(Source)   
 http://mirrors.tuna.tsinghua.edu.cn/arch4edu/$arch
 
-2. Add
+2. Then add
 ```
 [arch4edu]
 SigLevel = Never
