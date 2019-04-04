@@ -2,6 +2,8 @@
 	* China
 		* Tsinghua University (Source)   
 `http://mirrors.tuna.tsinghua.edu.cn/arch4edu/$arch`
+		* Nanjing University  
+`https://mirrors.nju.edu.cn/arch4edu/$arch`
 		* Yunnan University  
 `https://mirrors.ynuosa.org/arch4edu/$arch`
 
