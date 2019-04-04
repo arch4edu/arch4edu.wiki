@@ -1,3 +1,4 @@
+### [Home](https://github.com/arch4edu/arch4edu/wiki)
 ### User's Manual
 * [Add arch4edu to your Archlinux](Add-arch4edu-to-your-Archlinux)
 * [Mark a package OUT_OF_DATE](Mark-a-package-OUT_OF_DATE)
