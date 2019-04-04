@@ -1,16 +1,18 @@
 ### Introduction
 
-Arch4edu is a community repository for Archlinux. This repository strives to provide the latest versions of most software used by college students.
+Arch4edu is a community repository for Archlinux and ArchlinuxARM. This repository strives to provide the latest versions of most software used by college students.
 
 In details, we are maintaining the software including but not limited to the following areas:
 
-* Android Developing
-* Digital Image Processing
-* Machine Learning
-* Machine Translation
-* Natural Language Processing
-* Speech Signal Processing
-* Tools for Programing Languages
+* Android developing
+* ARM developing
+* Deep learning
+* Digital image processing
+* Machine learning
+* Machine translation
+* Natural language processing
+* Speech signal Processing
+* Tools for programming languages
 
 ### User's Manual
 * [Add arch4edu to your Archlinux](Add-arch4edu-to-your-Archlinux)
