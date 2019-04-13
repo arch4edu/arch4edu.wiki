@@ -1,7 +1,7 @@
 1. Please select a mirror site of arch4edu.
 	* China
 		* Tsinghua University (Source)   
-`http://mirrors.tuna.tsinghua.edu.cn/arch4edu/$arch`
+`https://mirrors.tuna.tsinghua.edu.cn/arch4edu/$arch`
 		* Nanjing University  
 `https://mirrors.nju.edu.cn/arch4edu/$arch`
 		* Yunnan University  
