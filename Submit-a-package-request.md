@@ -1,7 +1,7 @@
 If you wish us to maintain a package, this package should:
 
 * be used mostly by colleague students
-* have an EULA that permit third-party to distribute it
+* have an EULA that permits third-party to distribute it
 * [Optional] have been submitted to [AUR](http://aur.archlinux.org)
 
 If so, you can [submit an issue](../issues) with title `Package Request: <name of the package>`.
