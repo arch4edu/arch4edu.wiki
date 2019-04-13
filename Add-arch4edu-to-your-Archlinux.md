@@ -26,7 +26,7 @@ to your `/etc/pacman.conf`.
 > * `<the mirror site you choose>` should be replace with the mirror site's URL.
 > * `SigLevel = Never` will be removed when we have an Archlinux Trusted User.
 
-3. **Recommended**: Please also install `pkgstats` to help us learn the trends of the packages we maintaining.
+4. [**Recommended**] Please also install `pkgstats` to help us learn the trends of the packages we maintaining.
 ```
 $ pacman -S pkgstats
 ```
