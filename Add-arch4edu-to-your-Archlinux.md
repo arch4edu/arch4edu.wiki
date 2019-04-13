@@ -7,10 +7,18 @@
 		* Yunnan University  
 `https://mirrors.ynuosa.org/arch4edu/$arch`
 
-2. Then add
+2. Import GPG key
+
+```sh
+$ pacman-key --recv-keys 7931B6D628C8D3BA
+$ pacman-key --finger 7931B6D628C8D3BA
+$ pacman-key --lsign-key 7931B6D628C8D3BA
+```
+
+3. Then add
+
 ```
 [arch4edu]
-SigLevel = Never
 Server = <the mirror site you choose>
 ```
 to your `/etc/pacman.conf`.
