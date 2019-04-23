@@ -46,22 +46,16 @@ Here are the explainations.
 
 If you want to run lilac.py locally, you need to:
 
-1. Clone lilac and download the minimal libraries for lilac
+1. Add lilac to your PYTHONPATH
 ```
-git clone https://github.com/archlinuxcn/lilac.git
-cd lilac
-wget "https://raw.githubusercontent.com/lilydjwg/winterpy/master/pylib/"{archpkg,htmlutils,mailutils,myutils,nicelogger,serializer}.py
+export PYTHONPATH=$PYTHONPATH:/path/to/lilac:/path/to/lilac/vendor
 ```
-2. Add lilac to your PYTHONPATH
-```
-export PYTHONPATH=$PYTHONPATH:/path/to/lilac
-```
-3. Make sure the following code has been added to the end of your `lilac.py`
+2. Make sure the following code has been added to the end of your `lilac.py`
 ```
 if __name__ == '__main__'
-  single_main()
+    single_main(build_prefix)
 ```
-4. Run your lilac.py
+3. Run your lilac.py
 ```
 ./lilac.py
 ```
