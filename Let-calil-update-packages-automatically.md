@@ -1,40 +1,44 @@
 ### Who is calil
 calil is the build bot for arch4edu.
-It is a variant of [lilac](https://github.com/archlinuxcn/lilac), the build bot for archlinuxcn developed by [lilydjwg](https://github.com/lilydjwg).
+It is a variant of [lilac](https://github.com/archlinuxcn/lilac) which is the build bot for [archlinuxcn](https://github.com/archlinuxcn/repo) developed by [lilydjwg](https://github.com/lilydjwg).
 
-calil will run at 0:00 everyday. It uses nvchecker to find the packages which have new versions and updates them if they have `lilac.py`.
+calil will run at 0:10 CST everyday. It will to find the packages which have new versions and update them if they have `lilac.py`.
 
-### How to write a lilac.py for a package
+### How to write a `lilac.py` for a package
 
-Each package should have a `lilac.py` under the folder named its package base.
+Each package should have a `lilac.py` under the folder named with its `pkgbase`.
 
 This is the most simple lilac.py file, and it suits for most packages in AUR.
 
-```
+```python
 #!/usr/bin/env python3
-
 from lilaclib import *
 
-build_prefix = 'extra-x86_64'
+maintainers = [{'github': 'your_github_id'}]
+update_on = [{'aur': None}]
+build_prefix = ['extra-x86_64']
 pre_build = aur_pre_build
 post_build = aur_post_build
 
 if __name__ == '__main__':
-  single_main()
+    single_main(build_prefix)
 ```
 
 Here are the explainations.
 
-* `build_prefix` is a string. It should be a prefix of the build scripts in package `devtools` and `devtools-arch4ecu`, which means one of:
-	* `extra-x86_64`: if this package is not a multilib package and all of its dependencies are in the official repositories.
-	* `multilib`: if this package is a multilib package and all of its dependencies are in the official repositories.
-	* `arch4edu-x86_64`: if this package is not a multilib package and some of its dependencies are in arch4edu.
-	* `multilib-arch4edu`: if this package is a multilib package and some of its dependencies are in arch4edu.  
-**NOTE**:We don't maintain any package for i686 architecture.
+* `update_on` is a list of dictionaries. Each dictionary is a upstream configuration. If any upstream contains update, calil will start to build this package. Here are some examples:
+	* `[{'aur': None}]`: to set the package with the folder name on AUR as a upstream. Beware some `pkgname` may not be any 
+* `build_prefix` is a list of strings. Each string should be a prefix of the build scripts in [`devtools`](https://www.archlinux.org/packages/extra/any/devtools/) or [`devtools-qemu`](https://aur.archlinux.org/packages/devtools-qemu), which means one of:
+	* `extra-x86_64`: to build a package with `x86_64` or `any` architecture and having no dependency in `[multilib]`.
+	* `multilib`: to build a package with `x86_64` architecture and having dependency in `[multilib]`.
+	* `extra-armv6h`: to build a package with `armv6h` architecture by `qemu`.
+	* `extra-armv7h`: to build a package with `armv7h` architecture by `qemu`.
+	* `extra-aarch64`: to build a package with `aarch64` architecture by `qemu`.
+**NOTE**: There are also `arch4edu-x86_64-build` and `multilib-arch4edu-build` in [`devtools-arch4edu`]('https://github.com/arch4edu/devtools-arch4edu'). But don't use them here.
 
-* `depends` is a list. It should be the dependencies of this package in arch4edu. lilac will try to update the dependencies before update the package.
+* `repo_depends` is a list of strings. Each string should be the dependencies of this package in arch4edu. calil will try to update the dependencies before update the package.
 
-* `packages` is the list of the packages you want to build from the PKGBUILD. If it is not defined or `None`, lilac will build all packages in the PKGBUILD.
+* `packages` is the list of the packages you want to build from the PKGBUILD. If it is not defined or `None`, calil will build all packages in the PKGBUILD.
 
 * `pre_build()` will be executed before the package is built. In usual, it uses `aur_pre_build` to obtain PKGBUILD from AUR. It also modifies the PKGBUILD after that in some cases.
 
