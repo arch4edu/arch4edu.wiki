@@ -6,8 +6,6 @@
 
 ### Maintainer's Manual
 * [Add a package to arch4edu](Add-a-package-to-arch4edu)
-* [Use nvchecker to check new version](Use-nvchecker-to-check-new-version)
-* [Let calil update packages automatically](Let-calil-update-packages-automatically)
 * [Tricks & tips](Tricks-and-tips)
 
 ### Make arch4edu stronger
