@@ -54,6 +54,12 @@ def pre_build():
 
 > Doesn't work with multi-line shell arrays.
 
+#### Run shell command in `lilac.py`
+
+```python
+run_cmd(['wget', '-O', '-', 'https://github.com/arch4edu/arch4edu'])
+```
+
 #### Add parameters to the build script
 In `lilac.py`, you can use:
 * `build_args` to set the parameters for `archbuild` scripts like `extra-x86_64-build`
