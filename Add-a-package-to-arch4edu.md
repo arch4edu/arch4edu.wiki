@@ -42,7 +42,7 @@ Here are the explanations.
 	* `{'github': 'username/repository'}`: to set a Github repository as a upstream.
 	* `{'alias': 'python'}`: to set `python` in the official repository as a upstream. This is a short alias of `{'archpkg': 'python', 'from_pattern': "'^(\d+\.\d+)\..*'", 'to_pattern': '\1'}` and will only be triggered when there is a major update of `python`. All aliases are listed in [here](https://github.com/archlinuxcn/lilac/blob/master/lilac2/aliases.yaml).
 
-> More upstream examples can be found in [`Tips and tricks`](https://github.com/arch4edu/arch4edu/wiki/Tricks-and-tips) and [`nvchecker`](https://github.com/lilydjwg/nvchecker).
+> More upstream examples can be found in [`Tips and tricks`](https://github.com/arch4edu/arch4edu/wiki/Tips-and-tricks) and [`nvchecker`](https://github.com/lilydjwg/nvchecker).
 
 * `build_prefix` is a list of strings. Each string should be a prefix of the build scripts in [`devtools`](https://www.archlinux.org/packages/extra/any/devtools/) or [`devtools-qemu`](https://aur.archlinux.org/packages/devtools-qemu), which means one of:
 	* `extra-x86_64`: to build a package with `x86_64` or `any` architecture and having no dependency in `[multilib]`.

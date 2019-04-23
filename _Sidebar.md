@@ -6,7 +6,7 @@
 
 ### Maintainer's Manual
 * [Add a package to arch4edu](Add-a-package-to-arch4edu)
-* [Tricks & tips](Tricks-and-tips)
+* [Tips and tricks](Tips-and-tricks)
 
 ### Make arch4edu stronger
 * [Star our repository](Star-our-repository)
