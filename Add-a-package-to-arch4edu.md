@@ -36,7 +36,7 @@ Here are the explanations.
 
 * `maintainers` is a list of maintainer configurations. You can use:
 	* `{'github': 'your_github_id'}`: to recieve the build logs with your public email address on Github.
-	* `{'github': 'your_github_id', 'email': 'Your Name <email@exmaple.com>'}`: to recieve the build logs with any email you want.
+	* `{'github': 'your_github_id', 'email': 'Your Name <email@exmaple.com>'}`: to receive the build logs with any email you want.
 * `update_on` is a list of upstream configurations. If any upstream contains update, calil will start to build this package. The configurations will be converted and forwarded to [`nvchecker`](https://github.com/lilydjwg/nvchecker) so any `nvchecker` compatible configuration can be used here. Here are some commonly used upstreams:
 	* `{'aur': None}`: to set the package with the folder name on AUR as a upstream. For the packages which have multiple `pkgname`s but none of them is equal to `pkgbase`, you need to change `None` to one of those `pkgname`s.
 	* `{'github': 'username/repository'}`: to set a Github repository as a upstream.
