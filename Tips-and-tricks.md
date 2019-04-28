@@ -15,7 +15,7 @@
 
 #### Set a webpage as an upstream
 ```
-{'url': 'http://url', 'regex': 'regular-expression'}
+{'url': 'https://example.com', 'regex': 'regular-expression'}
 ```
 
 #### Edit PKGBUILD before building the package
