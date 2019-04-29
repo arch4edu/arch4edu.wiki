@@ -4,7 +4,7 @@ Now arch4edu lets [calil](https://github.com/calilbot) to build package automati
 calil is the build bot for arch4edu.
 It is a variant of [lilac](https://github.com/archlinuxcn/lilac) which is the build bot for [archlinuxcn](https://github.com/archlinuxcn/repo) developed by [lilydjwg](https://github.com/lilydjwg).
 
-calil will run at 0:10 CST everyday. It will to find the packages which have new versions and update them if they have `lilac.py`.
+calil will run at 0:10 CST everyday. It will update the packages which have new versions if they have `lilac.py`.
 
 ### How to added a package
 
