@@ -41,7 +41,7 @@ def pre_build():
 	download_official_pkgbuild('pkgname')
 ```
 
-#### Add element to `arch`, `depends`, `makedepends` or any other one-line shell arrays in the PKGBUILD
+#### Add values into `arch`, `depends`, `makedepends` or any other one-line shell arrays in the PKGBUILD
 
 ```python
 def pre_build():
