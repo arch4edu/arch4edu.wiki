@@ -49,7 +49,7 @@ def pre_build():
 	add_arch(['armv6h', 'armv7h', 'aarch64'])
 	add_depends(['pkgname'])
 	add_makedepends(['pkgname'])
-	_add_into_array('array', ['pkgname'])
+	_add_into_array('array', ['value'])
 ```
 
 > Doesn't work with multi-line shell arrays.
