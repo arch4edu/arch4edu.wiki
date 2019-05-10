@@ -6,7 +6,9 @@
 `https://mirrors.nju.edu.cn/arch4edu/$arch`
 		* Yunnan University  
 `https://mirrors.ynuosa.org/arch4edu/$arch`
-
+	* United States
+		* Keybase  
+`https://keybase.pub/arch4edu/$arch`
 2. Import GPG key
 
 ```sh
