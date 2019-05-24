@@ -1,6 +1,6 @@
 ### Introduction
 
-Arch4edu is a community repository for Archlinux and ArchlinuxARM. This repository strives to provide the latest versions of most software used by college students.
+arch4edu is a community repository for Archlinux and ArchlinuxARM. This repository strives to provide the latest versions of most software used by college students.
 
 In details, we are maintaining the software including but not limited to the following areas:
 
@@ -27,4 +27,4 @@ In details, we are maintaining the software including but not limited to the fol
 ### Make arch4edu stronger
 * [Star our repository](Star-our-repository)
 * [Apply to become a maintainer](Apply-to-become-a-maintainer)
-* [Create a mirror site](Create-a-mirror-site)
+* [Create a mirror site of arch4edu](Create-a-mirror-site-of-arch4edu)
