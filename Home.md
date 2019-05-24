@@ -27,4 +27,4 @@ In details, we are maintaining the software including but not limited to the fol
 ### Make arch4edu stronger
 * [Star our repository](Star-our-repository)
 * [Apply to become a maintainer](Apply-to-become-a-maintainer)
-* [Apply for creating a mirror site](Apply-for-creating-a-mirror-site)
+* [Create a mirror site](Create-a-mirror-site)
