@@ -1,4 +1,4 @@
-If you would like to create a mirror site of arch4edu, you can use the following recommended command to sync the full arch4edu repository:
+If you would like to create a mirror site of arch4edu, you can use the following command to sync the full arch4edu repository:
 
 ```sh
 rsync -rtlivH --delete-after --delay-updates --safe-links --max-delete=1000 \
