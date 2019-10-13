@@ -8,7 +8,7 @@
 `https://mirrors.ynuosa.org/arch4edu/$arch`
 	* United States
 		* Keybase  
-`https://keybase.pub/arch4edu/$arch`
+`https://arch4edu.keybase.pub/$arch`
 2. Import GPG key
 
 ```sh
