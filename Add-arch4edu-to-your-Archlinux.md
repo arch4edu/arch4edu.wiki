@@ -4,6 +4,8 @@
 `https://mirrors.tuna.tsinghua.edu.cn/arch4edu/$arch`
 		* Nanjing University  
 `https://mirrors.nju.edu.cn/arch4edu/$arch`
+		* Ping An Cloud
+`https://mirrors.pinganyun.com/arch4edu/$arch`
 		* Yunnan University  
 `https://mirrors.ynuosa.org/arch4edu/$arch`
 	* United States
