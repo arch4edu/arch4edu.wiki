@@ -24,7 +24,7 @@ from lilaclib import *
 
 maintainers = [{'github': 'your_github_id'}]
 update_on = [{'aur': None}]
-build_prefix = ['extra-x86_64']
+build_prefix = 'extra-x86_64'
 pre_build = aur_pre_build
 post_build = aur_post_build
 
@@ -44,7 +44,7 @@ Here are the explanations.
 
 > More upstream examples can be found in [`Tips and tricks`](https://github.com/arch4edu/arch4edu/wiki/Tips-and-tricks) and [`nvchecker`](https://github.com/lilydjwg/nvchecker).
 
-* `build_prefix` is a list of strings. Each string should be a prefix of the build scripts in [`devtools`](https://www.archlinux.org/packages/extra/any/devtools/) or [`devtools-qemu`](https://aur.archlinux.org/packages/devtools-qemu), which means one of:
+* `build_prefix` should be one of the prefixes of the build scripts in [`devtools`](https://www.archlinux.org/packages/extra/any/devtools/) or [`devtools-qemu`](https://aur.archlinux.org/packages/devtools-qemu) which are:
 	* `extra-x86_64`: to build a package with `x86_64` or `any` architecture and having no dependency in `[multilib]`.
 	* `multilib`: to build a package with `x86_64` architecture and having dependencies in `[multilib]`.
 	* `extra-armv6h`: to build a package with `armv6h` architecture by `qemu`.
