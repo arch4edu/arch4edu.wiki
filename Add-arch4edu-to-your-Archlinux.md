@@ -1,18 +1,5 @@
-1. Please select a mirror site of arch4edu.
-	* China
-		* Tsinghua University (Source)   
-`https://mirrors.tuna.tsinghua.edu.cn/arch4edu/$arch`
-		* Nanjing University  
-`https://mirrors.nju.edu.cn/arch4edu/$arch`
-		* Ping An Cloud  
-`https://mirrors.pinganyun.com/arch4edu/$arch`
-		* Tencent  
-`https://mirrors.tencent.com/arch4edu/$arch`
-		* Yunnan University  
-`https://mirrors.ynuosa.org/arch4edu/$arch`
-	* United States
-		* Keybase  
-`https://arch4edu.keybase.pub/$arch`
+1. Please select a mirror site of arch4edu from the [mirrorlist](https://github.com/arch4edu/mirrorlist/blob/master/mirrorlist.arch4edu).
+
 2. Import GPG key
 
 ```sh
