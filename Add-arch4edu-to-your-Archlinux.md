@@ -1,6 +1,6 @@
 1. Please select a mirror site of arch4edu from the [mirrorlist](https://github.com/arch4edu/mirrorlist/blob/master/mirrorlist.arch4edu).
 
-2. Import GPG key
+2. Import GPG key or install the `arch4edu-keyring` package from [AUR](https://aur.archlinux.org/packages/arch4edu-keyring).
 
 ```sh
 $ pacman-key --recv-keys 7931B6D628C8D3BA
