@@ -7,7 +7,7 @@ $ pacman-key --recv-keys 7931B6D628C8D3BA
 $ pacman-key --finger 7931B6D628C8D3BA
 $ pacman-key --lsign-key 7931B6D628C8D3BA
 ```
-Or import the key by installing the `devtools-arch4edu` package. Please make sure that the hashsum is correct.
+Or import the key by installing the `arch4edu-keyring` package. Please make sure that the hashsum is correct.
 
 ```
 $ curl -O https://mirrors.tuna.tsinghua.edu.cn/arch4edu/any/arch4edu-keyring-20200805-2-any.pkg.tar.zst
