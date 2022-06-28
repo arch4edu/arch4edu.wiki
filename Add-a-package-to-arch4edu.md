@@ -47,3 +47,7 @@ post_build: aur-post-build
 * `pre_build` is a list of shell command. It will be executed before the package is built. You can also use some [common scripts in cactus](https://github.com/arch4edu/cactus/tree/main/builder/bin) such as `aur-pre-build` to obtain the PKGBUILD from AUR.
 
 * `post_build` is also a list of shell command. It will be executed after the package is built successfully. You can also use some [common scripts in cactus](https://github.com/arch4edu/cactus/tree/main/builder/bin) such as `aur-post-build` to add and commit the changes.
+
+### Check the build status
+
+You can check the build status and build logs at https://arch4edu.github.io/ .
