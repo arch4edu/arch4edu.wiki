@@ -1,18 +1,18 @@
-If you wish us to maintain a package, this package should:
+You can try create a pull request to [submit a package to arch4edu](https://github.com/arch4edu/arch4edu/wiki/Add-a-package-to-arch4edu) rather than submiting a package request. 
 
-* be used mostly by colleague students
-* have an EULA that permits third-party to distribute it
-* [Optional] have been submitted to [AUR](http://aur.archlinux.org)
+If you do want to submit a package request, please make sure that this package:
 
-If so, you can [submit an issue](../issues) with title `Package Request: <name of the package>`.
-The issue should mention:
+* is used mostly by colleague students
+* has an EULA that permits third-party to distribute it
+* [Recommend] have been submitted to [AUR](http://aur.archlinux.org)
+
+Please create an issue with title `Package Request: <name of the package>` including: 
 * A short introduction to this package
 * The homepage of this package
-* [Optional] The link of this package in [AUR](http://aur.archlinux.org)
+* [Recommend] The link of this package in [AUR](http://aur.archlinux.org)
 
 > Please check if there is already an issue about this package before you submit a new issue.
 
-If any maintainer takes over this package, it will be added to the repository and the issue will be closed.
-
 If none of us answers your request, you may consider to:
+* [Add the package to arch4edu](https://github.com/arch4edu/arch4edu/wiki/Add-a-package-to-arch4edu)
 * [Apply to become a maintainer](Apply-to-become-a-maintainer)
