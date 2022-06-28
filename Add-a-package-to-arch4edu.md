@@ -2,7 +2,13 @@ Now arch4edu employs [cactus](https://github.com/arch4edu/cactus) as the package
 
 ### How to added a package
 
-If you want to add a package to arch4edu, please:
+Please ensure that this package should:
+
+* be used mostly by colleague students
+* have an EULA that permits third-party to distribute it
+* [Recommended] have been submitted to [AUR](http://aur.archlinux.org)
+
+If the package meets the above requirement, then:
 
 1. Create a folder in the arch4edu repository. In most cases, it should be named with the `pkgbase` of this package. You may want to place the folder in directories like `x86_64` or `any`.
 2. Write a `cactus.yaml` in this folder.
