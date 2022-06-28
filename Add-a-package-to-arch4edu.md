@@ -2,11 +2,11 @@ Now arch4edu employs [cactus](https://github.com/arch4edu/cactus) as the package
 
 ### How to added a package
 
-Please ensure that this package should:
+Please make sure that this package:
 
-* be used mostly by colleague students
-* have an EULA that permits third-party to distribute it
-* [Recommended] have been submitted to [AUR](http://aur.archlinux.org)
+* is used mostly by colleague students
+* has an EULA that permits third-party to distribute it
+* [Recommended] has been submitted to [AUR](http://aur.archlinux.org)
 
 If the package meets the above requirement, then:
 
