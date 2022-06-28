@@ -13,4 +13,4 @@
 * [Star our repository](Star-our-repository)
 * [Apply to become a maintainer](Apply-to-become-a-maintainer)
 * [Create a mirror site of arch4edu](Create-a-mirror-site-of-arch4edu)
-* [Host a build runner for arch4edu](Host-a-build-runner)
+* [Host a build runner for arch4edu](Host-a-build-runner-for-arch4edu)
