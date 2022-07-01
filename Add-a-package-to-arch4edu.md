@@ -27,14 +27,20 @@ build_prefix: extra-x86_64
 pre_build: aur-pre-build
 post_build: aur-post-build
 ```
-#### Detailed explanation
+#### Configurations
 * `nvchecker` is a list of upstream configurations for [nvchecker](https://github.com/lilydjwg/nvchecker). If any upstream contains update, cactus will start to build this package.
   * See also the [documentation for nvchecker](https://nvchecker.readthedocs.io/en/latest/) and the existing `cactus.yaml` in arch4edu.
   * You can also use some [aliases](https://github.com/arch4edu/cactus/blob/main/seeker/aliases.yaml) for some most used configurations such as `alias: python` which is a short alias of `{'archpkg': 'python', 'from_pattern': "'^(\d+\.\d+)\..*'", 'to_pattern': '\1'}` and will be triggered when there is a major update of `python`.
 
 * `build_prefix` should be one of the prefixes of the build scripts in [`devtools`](https://www.archlinux.org/packages/extra/any/devtools/), including:
-  * `extra-x86_64`: to build a package with `x86_64`, `aarch64` or `any` architecture.
+  * `extra-x86_64`: to build a package with `x86_64` or `any` architecture. It is also patched and can be used to build `aarch64` packages.
   * `multilib`: to build a package with `x86_64` architecture and depending on packages in `[multilib]`.
+
+* `pre_build` is a list of shell command. It will be executed before the package is built. You can also use some [common scripts in cactus](https://github.com/arch4edu/cactus/tree/main/builder/bin) such as `aur-pre-build` to obtain the PKGBUILD from AUR.
+
+* `post_build` is also a list of shell command. It will be executed after the package is built successfully. You can also use some [common scripts in cactus](https://github.com/arch4edu/cactus/tree/main/builder/bin) such as `aur-post-build` to add and commit the changes.
+
+#### Additional configurations
 
 * `depends` is a list of dependency configurations needed to run the package. Only the dependencies in arch4edu need to be configured here and they can be recursively resolved. Each configuration should be one of:
 	* `pkgbase`: full path to the package folder, e.g. `x86_64/yay`
@@ -44,9 +50,6 @@ post_build: aur-post-build
 	* `pkgbase`: full path to the package folder, e.g. `x86_64/yay`
 	* `pkgbase: pkgname`: full path to the package folder and a specific package in it.
 
-* `pre_build` is a list of shell command. It will be executed before the package is built. You can also use some [common scripts in cactus](https://github.com/arch4edu/cactus/tree/main/builder/bin) such as `aur-pre-build` to obtain the PKGBUILD from AUR.
-
-* `post_build` is also a list of shell command. It will be executed after the package is built successfully. You can also use some [common scripts in cactus](https://github.com/arch4edu/cactus/tree/main/builder/bin) such as `aur-post-build` to add and commit the changes.
 
 ### Check the build status
 
