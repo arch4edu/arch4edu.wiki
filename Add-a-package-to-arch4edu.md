@@ -17,7 +17,10 @@ If the package meets the above requirement, then:
 
 ### How to write a `cactus.yaml` for a package
 
-[`template/x86_64-simple.yaml`](https://github.com/arch4edu/arch4edu/blob/master/template/x86_64-simple.yaml) is an example `cactus.yaml` for building x86_64 packages, and it suits most packages in AUR. You can just create `cactus.yaml` as a symbolic link to this file.
+There are some templates of `cactus.yaml` are available under [template](https://github.com/arch4edu/arch4edu/blob/master/template).
+
+[`template/cactus-full.yaml`](https://github.com/arch4edu/arch4edu/blob/master/template/cactus-full.yaml) is the full documention and example of `cactus.yaml`. But in most situation, you can start with a simplified 
+[`template/x86_64-simple.yaml`](https://github.com/arch4edu/arch4edu/blob/master/template/x86_64-simple.yaml) for building most x86_64 packages in AUR packages. You can just create `cactus.yaml` as a symbolic link to this file.
 
 ```yaml
 nvchecker:
