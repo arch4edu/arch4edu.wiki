@@ -18,7 +18,7 @@ In details, we are maintaining the software including but not limited to the fol
 * [Add arch4edu to your Archlinux](Add-arch4edu-to-your-Archlinux)
 * [Mark a package OUT_OF_DATE](Mark-a-package-OUT_OF_DATE)
 * [Submit a package request](Submit-a-package-request)
-* [Add a package into arch4edu](Add-a-package-to-arch4edu)
+* [Add a package to arch4edu](Add-a-package-to-arch4edu)
 * [FAQ](FAQ)
 
 ### Maintainer's Manual
