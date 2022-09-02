@@ -36,7 +36,8 @@ post_build: aur-post-build
   * You can also use some [aliases](https://github.com/arch4edu/cactus/blob/main/seeker/aliases.yaml) for some most used configurations such as `alias: python` which is a short alias of `{'archpkg': 'python', 'from_pattern': "'^(\d+\.\d+)\..*'", 'to_pattern': '\1'}` and will be triggered when there is a major update of `python`.
 
 * `build_prefix` should be one of the prefixes of the build scripts in [`devtools`](https://www.archlinux.org/packages/extra/any/devtools/), including:
-  * `extra-x86_64`: to build a package with `x86_64` or `any` architecture. It is also patched and can be used to build `aarch64` packages.
+  * `extra-x86_64`: to build a package with `x86_64` or `any` architecture.
+  * `extra-aarch64`: to build a package with `aarch64` architecture.
   * `multilib`: to build a package with `x86_64` architecture and depending on packages in `[multilib]`.
 
 * `pre_build` is a list of shell command. It will be executed before the package is built. You can also use some [common scripts in cactus](https://github.com/arch4edu/cactus/tree/main/builder/bin) such as `aur-pre-build` to obtain the PKGBUILD from AUR.
