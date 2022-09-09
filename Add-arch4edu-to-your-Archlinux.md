@@ -11,7 +11,7 @@ Or import the key by installing the `arch4edu-keyring` package. Please make sure
 
 ```
 $ curl -O https://mirrors.tuna.tsinghua.edu.cn/arch4edu/any/arch4edu-keyring-20200805-1-any.pkg.tar.zst
-$ sha256sum arch4edu-keyring-20200805-2-any.pkg.tar.zst
+$ sha256sum arch4edu-keyring-20200805-1-any.pkg.tar.zst
 a6abbb16e57bb9065689f5b5391c945e35e256f2e6dbfa11476fdfe880f72775  arch4edu-keyring-20200805-1-any.pkg.tar.zst
 # pacman -U arch4edu-keyring-20200805-1-any.pkg.tar.zst
 ```
