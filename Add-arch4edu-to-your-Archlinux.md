@@ -3,17 +3,17 @@
 2. Import GPG key from GPG servers.
 
 ```sh
-$ pacman-key --recv-keys 7931B6D628C8D3BA
-$ pacman-key --finger 7931B6D628C8D3BA
-$ pacman-key --lsign-key 7931B6D628C8D3BA
+# pacman-key --recv-keys 7931B6D628C8D3BA
+# pacman-key --finger 7931B6D628C8D3BA
+# pacman-key --lsign-key 7931B6D628C8D3BA
 ```
 Or import the key by installing the `arch4edu-keyring` package. Please make sure that the hashsum is correct.
 
 ```
-$ curl -O https://mirrors.tuna.tsinghua.edu.cn/arch4edu/any/arch4edu-keyring-20200805-1-any.pkg.tar.zst
-$ sha256sum arch4edu-keyring-20200805-2-any.pkg.tar.zst
+# curl -O https://mirrors.tuna.tsinghua.edu.cn/arch4edu/any/arch4edu-keyring-20200805-1-any.pkg.tar.zst
+# sha256sum arch4edu-keyring-20200805-2-any.pkg.tar.zst
 a6abbb16e57bb9065689f5b5391c945e35e256f2e6dbfa11476fdfe880f72775  arch4edu-keyring-20200805-1-any.pkg.tar.zst
-$ pacman -U arch4edu-keyring-20200805-1-any.pkg.tar.zst
+# pacman -U arch4edu-keyring-20200805-1-any.pkg.tar.zst
 ```
 
 3. Then add
