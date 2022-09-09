@@ -2,7 +2,7 @@
 
 2. Import GPG key from GPG servers.
 
-```sh
+```
 # pacman-key --recv-keys 7931B6D628C8D3BA
 # pacman-key --finger 7931B6D628C8D3BA
 # pacman-key --lsign-key 7931B6D628C8D3BA
@@ -26,5 +26,5 @@ to your `/etc/pacman.conf`.
 
 4. [**Recommended**] Please also install `pkgstats` to help us learn the trends of the packages we maintaining.
 ```
-$ pacman -S pkgstats
+# pacman -S pkgstats
 ```
