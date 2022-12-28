@@ -5,11 +5,6 @@ rsync -rtlivH --delete-after --delay-updates --safe-links --max-delete=1000 \
 rsync://mirrors.tuna.tsinghua.edu.cn/arch4edu .
 ```
 
-There are some [scripts](https://gist.github.com/kescherCode/7957f487e8cd04206619fbc94ac620ea) that may help you to sync the repository, created by [@kescherCode](https://github.com/kescherCode).
+There are also some [scripts by kescherCode](https://gist.github.com/kescherCode/7957f487e8cd04206619fbc94ac620ea) to synchronize the repository.
 
-Then please [create an issue](https://github.com/arch4edu/arch4edu/issues) to contact us to include your mirror site in the [wiki page](https://github.com/arch4edu/arch4edu/wiki/Add-arch4edu-to-your-Archlinux).
-You need to have the following information in the issue:
-
-* The name of the country where the mirror site is hosted.
-* The name of the institution where the mirror site is hosted.
-* The URL of the mirror site.
+Then please [create a pull request](https://github.com/arch4edu/mirrorlist/pulls) to include your mirror site in the mirrorlist.
