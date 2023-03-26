@@ -8,7 +8,7 @@ rsync://mirrors.tuna.tsinghua.edu.cn/arch4edu .
 For file systems that don't support symlink:
 
 ```sh
-rsync -rtLivH --delete-after --delay-updates --safe-links --max-delete=1000 --exclude any \
+rsync -rtLivH --delete-after --delay-updates --max-delete=1000 --exclude any \
 rsync://mirrors.tuna.tsinghua.edu.cn/arch4edu .
 ```
 
