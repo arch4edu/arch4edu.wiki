@@ -1,6 +1,6 @@
 You can submit a package without being a maintainer. Just follow [this guide](https://github.com/arch4edu/arch4edu/wiki/Add-a-package-to-arch4edu) to submit a pull request.
 
-If you have many packages to submit or want to help to review the pull requests, then send your application with the following information to `i@jingbei.li` to become a maintainer:
+If you have many packages to submit or want to help to review the pull requests, then send your application with the following information to `admin@arch4edu.org` to become a maintainer:
 
 * Your identity
 	* Your name
