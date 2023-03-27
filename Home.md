@@ -28,4 +28,4 @@ In details, we are maintaining the software including but not limited to the fol
 * [Star our repository](Star-our-repository)
 * [Apply to become a maintainer](Apply-to-become-a-maintainer)
 * [Create a mirror site of arch4edu](Create-a-mirror-site-of-arch4edu)
-* [Host a build runner for arch4edu](Host-a-build-runner-for-arch4edu)
+* [Host a build server for arch4edu](Host-a-build-server-for-arch4edu)
