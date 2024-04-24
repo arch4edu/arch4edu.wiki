@@ -1,4 +1,4 @@
-Arch4edu employs a distributed packaging system based on [GitHub Actions](https://github.com/features/actions) to build all packages. So you can help to host a build server for arch4edu as a [self-hosted runner](https://docs.github.com/en/actions/hosting-your-own-runners) to build those packages which require some specific hardwares or more computing resources to compile.
+Arch4edu employs a [distributed packaging system](https://github.com/arch4edu/cactus) based on [GitHub Actions](https://github.com/features/actions) to build all packages. So you can help to host a build server for arch4edu as a [self-hosted runner](https://docs.github.com/en/actions/hosting-your-own-runners) to build those packages which require some specific hardwares or more computing resources to compile.
 
 The minimum requirements for hosting a build server are as follows:
 
