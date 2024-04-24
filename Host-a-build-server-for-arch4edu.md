@@ -4,7 +4,7 @@ The minimum requirements for hosting a build server are as follows:
 
 * A stable and reliable internet connection.
 * A minimum of 2GiB RAM.
-* A minimum of 60GiB disk storage.
+* A minimum of 100GiB disk storage.
 * Running the community edition of docker.
 * Being in the `docker` group to run docker without `sudo`.
 
